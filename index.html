@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>logan Bike Showroom</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0f0f0f;
+      color: #fff;
+    }
+    header {
+      background-color: #1e1e1e;
+      padding: 20px 50px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.8em;
+      color: #e91e63;
+    }
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #e91e63;
+    }
+    .banner {
+      background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .banner h2 {
+      font-size: 3em;
+      color: white;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    section {
+      padding: 50px;
+    }
+    .about {
+      background-color: #1a1a1a;
+      border-radius: 10px;
+      padding: 30px;
+      line-height: 1.8;
+    }
+    .models {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .bike-card {
+      background-color: #1f1f1f;
+      border-radius: 10px;
+      padding: 15px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 0 10px #e91e63;
+    }
+    .bike-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .bike-card h3 {
+      margin: 10px 0;
+      color: #e91e63;
+    }
+    .contact-btn {
+      display: block;
+      width: 200px;
+      margin: 30px auto 0;
+      padding: 12px;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .contact-btn:hover {
+      background-color: #c2185b;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+   </h1>  logan Bike Showroom 🏍️</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</<a>
+    <a href="#about">About</a>
+    <a href="#models">Bikes</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="banner">
+    <h2>Ride Your Dream Bike Today!</h2>
+  </div>
+
+  <section id="about">
+    <div class="about">
+      <h2>About Us</h2>
+      <p>Welcome to Machan Bike Showroom – your destination for top-quality bikes, from powerful sports models to comfortable cruisers. We deliver speed, style, and service like no one else. Come and explore our latest collections now!</p>
+    </div>
+  </section>
+
+  <section id="models">
+    <h2 style="text-align:center; margin-bottom:30px;">Our Bike Models</h2>
+    <div class="models">
+      <div class="bike-card">
+        <img src="https://images.unsplash.com/photo-1629471680321-51d41fbb77ba?auto=format&fit=crop&w=800&q=80" alt="Bike 1">
+        <h3>Yamaha R15 V4</h3>
+        <p>Sporty, sleek, and powerful – perfect for racers.</p>
+      </div>
+      <div class="bike-card">
+        <img src="https://images.unsplash.com/photo-1610641810345-9de144de2991?auto=format&fit=crop&w=800&q=80" alt="Bike 2">
+        <h3>Royal Enfield Classic 350</h3>
+        <p>Elegant and comfortable for long rides.</p>
+      </div>
+      <div class="bike-card">
+        <img src="https://images.unsplash.com/photo-1528291151371-7c0f7dbb45f5?auto=format&fit=crop&w=800&q=80" alt="Bike 3">
+        <h3>Honda CBR 650R</h3>
+        <p>Mid-range beast with great control and looks.</p>
+      </div>
+    </div>
+    <a id="contact"></a>
+    <button class="contact-btn">Contact Us</button>
+  </section>
+
+  <footer>
+    &copy; 2025 Machan Bike Showroom. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
